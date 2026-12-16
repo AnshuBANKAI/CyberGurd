@@ -300,10 +300,7 @@ The image trains the baseline during the build, runs as a non-root user, and inc
 - Human review queue for flagged content
 - Model card
 
-## License and author
+## Author
 
-Released under the **MIT License** (add a `LICENSE` file before publishing).
+**Author:** Anshu Sharma · [GitHub](https://github.com/AnshuBANKAI) · [LinkedIn](https://linkedin.com/in/anshu-sharma-2205a1204)
 
-**Author:** _Your Name_ · [GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-profile)
-
-> This tool provides automated, probabilistic assessments that can be wrong. It is intended to support human review, not replace it.
