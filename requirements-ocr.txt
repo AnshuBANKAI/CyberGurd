@@ -1,0 +1,3 @@
+# Optional: screenshot analysis (pulls in PyTorch, ~1 GB)
+-r requirements.txt
+easyocr>=1.7

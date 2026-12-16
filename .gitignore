@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+artifacts/_runs/
+artifacts/transformer/
+artifacts/baseline.joblib
+data/processed/*.csv
+*.egg-info/
+.DS_Store

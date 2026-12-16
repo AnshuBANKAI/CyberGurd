@@ -1,0 +1,9 @@
+# Training / evaluation
+-r requirements.txt
+pandas==3.0.6
+matplotlib==3.11.2
+seaborn==0.13.2
+# Transformer fine-tuning + optional auxiliary signals (toxic-bert etc.)
+torch>=2.2
+transformers>=4.44
+accelerate>=0.33

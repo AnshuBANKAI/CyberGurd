@@ -1,0 +1,71 @@
+{
+  "model": "tfidf_logreg",
+  "multiclass": {
+    "accuracy": 0.8555,
+    "macro_f1": 0.8464,
+    "per_class": {
+      "age": {
+        "precision": 0.9678747940691927,
+        "recall": 0.9849119865884325,
+        "f1-score": 0.9763190693809721,
+        "support": 1193.0
+      },
+      "ethnicity": {
+        "precision": 0.9847715736040609,
+        "recall": 0.9814502529510961,
+        "f1-score": 0.9831081081081081,
+        "support": 1186.0
+      },
+      "gender": {
+        "precision": 0.9118705035971223,
+        "recall": 0.8741379310344828,
+        "f1-score": 0.8926056338028169,
+        "support": 1160.0
+      },
+      "not_cyberbullying": {
+        "precision": 0.6701923076923076,
+        "recall": 0.5947098976109215,
+        "f1-score": 0.6301989150090416,
+        "support": 1172.0
+      },
+      "other_cyberbullying": {
+        "precision": 0.5950570342205324,
+        "recall": 0.6932447397563677,
+        "f1-score": 0.6404092071611254,
+        "support": 903.0
+      },
+      "religion": {
+        "precision": 0.9504541701073493,
+        "recall": 0.9615705931495405,
+        "f1-score": 0.9559800664451827,
+        "support": 1197.0
+      },
+      "accuracy": 0.8555278226398473,
+      "macro avg": {
+        "precision": 0.8467033972150942,
+        "recall": 0.8483375668484735,
+        "f1-score": 0.8464368333178744,
+        "support": 6811.0
+      },
+      "weighted avg": {
+        "precision": 0.8575655598189176,
+        "recall": 0.8555278226398473,
+        "f1-score": 0.855576006928639,
+        "support": 6811.0
+      }
+    }
+  },
+  "binary_bullying_vs_not": {
+    "threshold": 0.52,
+    "precision": 0.9111,
+    "recall": 0.9464,
+    "f1": 0.9284,
+    "roc_auc": 0.9242
+  },
+  "challenge_set": {
+    "n_benign": 30,
+    "n_abusive": 30,
+    "false_positive_rate": 0.067,
+    "recall": 0.633
+  }
+}

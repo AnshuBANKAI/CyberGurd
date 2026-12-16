@@ -1,0 +1,7 @@
+.git
+.venv
+__pycache__
+tests
+.github
+artifacts/_runs
+data/processed

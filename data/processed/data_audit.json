@@ -1,0 +1,23 @@
+{
+  "raw_rows": 76311,
+  "sarcasm_headline_rows_removed": 28619,
+  "null_text_removed": 4,
+  "duplicates_removed": 2282,
+  "final_rows": 45406,
+  "class_counts": {
+    "religion": 7977,
+    "age": 7956,
+    "ethnicity": 7908,
+    "not_cyberbullying": 7814,
+    "gender": 7732,
+    "other_cyberbullying": 6019
+  },
+  "headline_negatives_added": {
+    "train": 8000,
+    "val": 1500,
+    "test": 1500
+  },
+  "train_rows": 39782,
+  "val_rows": 8313,
+  "test_rows": 8311
+}
