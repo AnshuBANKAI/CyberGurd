@@ -1,4 +1,5 @@
 """Flask application factory."""
+from werkzeug.middleware.proxy_fix import ProxyFix
 from __future__ import annotations
 
 import logging
@@ -25,6 +26,7 @@ def create_app(config: Config | None = None, analyzer: Analyzer | None = None,
     cfg = config or Config()
     app = Flask(__name__, template_folder=str(ROOT / "templates"))
     app.config["MAX_CONTENT_LENGTH"] = cfg.max_upload_mb * 1024 * 1024
+    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
     limiter = Limiter(get_remote_address, app=app, default_limits=[cfg.rate_limit],
