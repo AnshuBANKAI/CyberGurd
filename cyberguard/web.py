@@ -1,5 +1,4 @@
 """Flask application factory."""
-from werkzeug.middleware.proxy_fix import ProxyFix
 from __future__ import annotations
 
 import logging
@@ -9,6 +8,7 @@ from flask import Flask, jsonify, render_template, request, send_file
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 from werkzeug.exceptions import HTTPException, RequestEntityTooLarge
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 from . import __version__
 from .analysis import Analyzer
@@ -140,3 +140,4 @@ def create_app(config: Config | None = None, analyzer: Analyzer | None = None,
         return jsonify(error="Internal server error"), 500
 
     return app
+##Anshu Sharma
